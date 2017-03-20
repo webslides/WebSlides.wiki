@@ -1,4 +1,4 @@
-Welcome to the Webslides wiki!
+Welcome to the WebSlides wiki!
 
 Here we'll be adding better explanation of the features we support and we'll also try to answer frequently asked questions that we've seen here/twitter etc.
 
