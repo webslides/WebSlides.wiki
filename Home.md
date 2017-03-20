@@ -13,6 +13,12 @@ You can create your own presentation instantly. Just a basic knowledge of HTML a
 
 We're only considering features that have to do with the sliding and presentation itself. If you want to add some tool to format code then, chances are we would not do it. Reason is that we're trying to focus on the presentation experience and you can add whatever you want on top of WebSlides!
 
+### What can I do with WebSlides?
+WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/components#slide=98), [videos](https://webslides.tv/demos/components#slide=101)...
+
+### Is WebSlides a framework?
+We are all tired of heavy CSS frameworks. WebSlides is a starting point that provides [basic structural components](https://webslides.tv/demos/components) and a [scalable CSS architecture](https://webslides.tv/demos/classes).
+
 ### How can I achieve PDF exporting?
 
 Please read [this comment](https://github.com/jlantunez/webslides/issues/5#issuecomment-287022002) from [@jonashaefele](https://github.com/jonashaefele). He made a plugin for DeckTape which I'm sure will be of help.
@@ -20,9 +26,3 @@ Please read [this comment](https://github.com/jlantunez/webslides/issues/5#issue
 ### How can I add a global footer/header?
 
 Please read [this issue](https://github.com/jlantunez/webslides/issues/57) in which we explain how to achieve it.
-
-### What can I do with WebSlides?
-WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/components#slide=98), [videos](https://webslides.tv/demos/components#slide=101)...
-
-### Is WebSlides a framework?
-We are all tired of heavy CSS frameworks. WebSlides is a starting point that provides [basic structural components](https://webslides.tv/demos/components) and a [scalable CSS architecture](https://webslides.tv/demos/classes).
