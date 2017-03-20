@@ -5,6 +5,10 @@ Here we'll be adding better explanation of the features we support and we'll als
 
 ## FAQ
 
+### How easy is WebSlides?
+
+You can create your own presentation instantly. Just a basic knowledge of HTML and CSS is required. Simply [choose a demo](https://webslides.tv/demos) and customize it in minutes.
+
 ### Can you add this new feature?
 
 We're only considering features that have to do with the sliding and presentation itself. If you want to add some tool to format code then, chances are we would not do it. Reason is that we're trying to focus on the presentation experience and you can add whatever you want on top of WebSlides!
