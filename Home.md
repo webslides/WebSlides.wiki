@@ -20,7 +20,7 @@ You can create your own presentation instantly. Just a basic knowledge of HTML a
 We're only considering features that have to do with the sliding and presentation itself. If you want to add some tool to format code then, chances are we would not do it. Reason is that we're trying to focus on the presentation experience and you can add whatever you want on top of WebSlides!
 
 ### What can I do with WebSlides?
-WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/components#slide=98), [videos](https://webslides.tv/demos/components#slide=101)...
+WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/components#slide=95), [videos](https://webslides.tv/demos/components#slide=101)...
 
 ### Is WebSlides a framework?
 We're all tired of heavy CSS frameworks. WebSlides is a starting point that provides [basic structural components](https://webslides.tv/demos/components) and a [scalable CSS architecture](https://webslides.tv/demos/classes).
