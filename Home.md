@@ -22,9 +22,6 @@ We're only considering features that have to do with the sliding and presentatio
 ### What can I do with WebSlides?
 WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/components#slide=95), [videos](https://webslides.tv/demos/components#slide=101)...
 
-### Is WebSlides a framework?
-We're all tired of heavy CSS frameworks. WebSlides is a starting point that provides [basic structural components](https://webslides.tv/demos/components) and a [scalable CSS architecture](https://webslides.tv/demos/classes).
-
 ### How can I achieve PDF exporting?
 
 Please read [this comment](https://github.com/jlantunez/webslides/issues/5#issuecomment-287022002) from [@jonashaefele](https://github.com/jonashaefele). He made a plugin for DeckTape which we're sure will be of help.
