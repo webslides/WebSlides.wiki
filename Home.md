@@ -2,10 +2,6 @@ Welcome to the WebSlides wiki! Here we'll be adding better explanation of the fe
 
 ## FAQ
 
-### Why WebSlides?
-
-There're excellent presentation tools out there. WebSlides is about telling the story, and sharing it in a beautiful way. Hypertext, clean code, and beauty as narrative elements.
-
 ### How easy is WebSlides?
 
 You can create your own presentation instantly. Just a basic knowledge of HTML and CSS is required. Simply [choose a demo](https://webslides.tv/demos) and customize it in minutes.
