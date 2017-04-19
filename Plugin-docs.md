@@ -43,3 +43,17 @@ There's a handful of keys that can be used to achieve navigation within WebSlide
 * `Space`: Go to the next slide.
 * `Home`: Go to the first slide.
 * `End`: Go to the last slide.
+
+## Video
+
+Any videos that have the `autoplay` attribute will get it removed and it will autoplay whenever you enter into the Slide. 
+
+Example:
+
+```markup
+<video autoplay loop poster="https://webslides.tv/static/images/peggy.jpg">
+  <source src="https://webslides.tv/static/videos/peggy.mp4" type="video/mp4">
+</video>
+```
+
+The video will play when you enter on that Slide and it will automatically pause whenever you exit from the slide.
