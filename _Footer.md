@@ -1,1 +1,1 @@
-[WebSlides](https://webslides.tv) — Create stories with karma :)
+Create stories with karma — [webslides.tv](https://webslides.tv)
