@@ -25,5 +25,4 @@ We're only considering features that have to do with the sliding and presentatio
 Please read [this comment](https://github.com/jlantunez/webslides/issues/5#issuecomment-287022002) from [@jonashaefele](https://github.com/jonashaefele). He made a plugin for DeckTape which we're sure will be of help.
 
 ### How can I add a global footer/header?
-
-Please read [this issue](https://github.com/jlantunez/webslides/issues/57) in which we explain how to achieve it.
+Just add a header/footer outside of the "main" element. Please read [this issue](https://github.com/jlantunez/webslides/issues/57) in which we explain how to achieve it.
