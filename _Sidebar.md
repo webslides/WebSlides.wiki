@@ -1,3 +1,5 @@
-### Why WebSlides?
+### Tutorials:
 
-There're excellent presentation tools out there. WebSlides is about telling the story, and sharing it in a beautiful way. Hypertext, clean code, and beauty as narrative elements.
+- [Components](https://webslides.tv/demos/components)
+- [Classes (CSS Syntax)](https://webslides.tv/demos/classes)
+- [Media (images, videos...)](https://webslides.tv/demos/media)
