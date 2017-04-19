@@ -51,7 +51,7 @@ Do you want to get your hands dirty? This is the API for the WebSlides module:
     <dt><a href="#goNext">goNext()</a></dt>
     <dd><p>Goes to the next slide.</p></dd>
     <dt><a href="#goPrev">goPrev()</a></dt>
-    <dd><p>Goes to the previous slide.</p>    
+    <dd><p>Goes to the previous slide.</p>
     </dd>
     <dt><a href="#registerPlugin">registerPlugin(key, cto)</a></dt>
     <dd><p>Registers a plugin to be loaded when the instance is created. It allows
@@ -118,7 +118,7 @@ These properties are inside of the WebSlides instance and they could be useful t
 
 ### Events
 
-WebSlides fires events on the WebSlide's element. 
+WebSlides fires events on the WebSlide's element.
 
 #### `ws:init`
 
@@ -176,25 +176,25 @@ Shows the node and adds the class that makes it "active".
 ### `slide.moveAfterLast()`
 Moves the section to the bottom of the section's list.
 
-**Emits**: <code>dom:leave</code>, <code>dom:enter</code>
+**Emits**: <code><a href="#Slide.domLeave">dom:leave</a></code>, <code><a href="#Slide.domEnter">dom:enter</a></code>
 <a name="moveBeforeFirst"></a>
 
 ### `slide.moveBeforeFirst()`
 Moves the section to the top of the section's list.
 
-**Emits**: <code>dom:leave</code>, <code>dom:enter</code>
+**Emits**: <code><a href="#Slide.domLeave">dom:leave</a></code>, <code><a href="#Slide.domEnter">dom:enter</a></code>
 <a name="enable"></a>
 
 ### `slide.enable()`
 Fires an enable event.
 
-**Emits**: <code>slide:enable</code>
+**Emits**: <code><a href="#Slide.enable">slide:enable</a></code>
 <a name="disable"></a>
 
 ### `slide.disable()`
 Fires a disable event.
 
-**Emits**: <code>slide:disable</code>
+**Emits**: <code><a href="#Slide.disable">slide:disable</a></code>
 <a name="Slide.isCandidate"></a>
 
 ### `Slide.isCandidate(el)` ⇒ <code>boolean</code>
@@ -223,4 +223,40 @@ position of the section.
 
 ### Properties
 
+- `el`: The DOM node to which the Slide represents.
+- `parent`: The section's parent Node. Usually the WebSlides container.
+- `i`: Position of the slide.
+
 ### Events
+
+Slides fire events on the slide's element. **All** of the events have a `slide` property on the `detail` which contains the instance.
+
+```javascript
+slide.addEventListener('slide:enable', event => {
+  // event.detail.slide contains the instance with all the methods and properties listed
+});
+```
+
+<a name="Slide.domEnter"></a>
+
+#### `dom:enter`
+
+Fired whenever the Slide enters the DOM again. This is useful to restore any elements that were affected by DOM Leave (below).
+
+<a name="Slide.domLeave"></a>
+
+#### `dom:leave`
+
+Fired whenever the Slide leaves the DOM. This is useful to deal with elements that may need special treatment if the Slide leaves the DOM. For example, `iframe` elements are reloaded whenever this happen.
+
+<a name="Slide.disable"></a>
+
+#### `slide:disable`
+
+Fired when the slide gets inactive (navigated away).
+
+<a name="Slide.enable"></a>
+
+#### `slide:enable`
+
+Fired when the slide gets active (navigated into).
