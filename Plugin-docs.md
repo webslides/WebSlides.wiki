@@ -50,7 +50,7 @@ Any videos that have the `autoplay` attribute will get it removed and it will au
 
 Example:
 
-```markup
+```html
 <video autoplay loop poster="https://webslides.tv/static/images/peggy.jpg">
   <source src="https://webslides.tv/static/videos/peggy.mp4" type="video/mp4">
 </video>
