@@ -35,6 +35,7 @@ WebSlides constructor accepts an object with options.
 const ws = new WebSlides({
   autoslide = false,
   changeOnClick = false,
+  loop = true,
   minWheelDelta = 40,
   scrollWait = 450,
   slideOffset = 50
