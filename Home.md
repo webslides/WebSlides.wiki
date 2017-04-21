@@ -1,14 +1,14 @@
-Welcome to the WebSlides wiki! Here we'll be adding better explanation of the features we support, documentation and we'll also try to answer frequently asked questions that we've seen here/twitter etc.
+Welcome to the WebSlides wiki! Here we'll be adding better explanation of the features we support, documentation and we'll also try to answer frequently asked questions that we've seen on Github, Twitter, etc.
 
 ## FAQ
 
 ### Why WebSlides
 
-There're excellent presentation tools out there. WebSlides is about telling the story, and sharing it in a beautiful way. Hypertext, clean code, and beauty as narrative elements.
+There're excellent presentation tools out there. WebSlides is about telling the story, and sharing it in a beautiful way. Hypertext, clean code, and beauty as narrative elements. This is about good karma and productivity.
 
 ### How easy is WebSlides?
 
-You can create your own presentation instantly. Just a basic knowledge of HTML and CSS is required. Simply [choose a demo](https://webslides.tv/demos) and customize it in minutes.
+You can create presentations and longform articles instantly. Just a basic knowledge of HTML and CSS is required. Designers, developers, marketers, and journalists can now focus on the content. Simply [choose a demo](https://webslides.tv/demos) and customize it in minutes.
 
 ### What can I do with WebSlides?
 WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. 
