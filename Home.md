@@ -13,7 +13,7 @@ You can create your own presentation instantly. Just a basic knowledge of HTML a
 ### What can I do with WebSlides?
 WebSlides is a cute solution for making HTML presentations, landings, portfolios, and long-forms. 
 
-* HTML/CSS: Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/media#slide=3), [videos](https://webslides.tv/demos/media#slide=17)...
+* HTML/CSS: Put [content wherever you want](https://webslides.tv/demos/components#slide=15), add [background images](https://webslides.tv/demos/media#slide=3), [videos](https://webslides.tv/demos/media#slide=17), etc.
 * JS: We wrote these [technical docs](https://github.com/webslides/WebSlides/wiki/Core-API) that are easy to understand, also by non-technical people. You can create self-running presentations, disable the loop feature, etc.
 
 ### Is WebSlides a framework?
