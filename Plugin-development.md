@@ -24,6 +24,7 @@ Here's the list with links to any plugins that have any relevant information:
 - `touch` - Allows to navigate with touch gestures.
 - [`video`](Plugin-docs#video) - Allows to pause video and autoplay them upon entering the slide.
 - [`youtube`](Plugin-docs#youtube) - Allows to control YouTube videos.
+- [`zoom`](Plugin-docs#slide-index) - Controls the slides index.
 
 ## Getting started
 
