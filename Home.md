@@ -1,5 +1,7 @@
 Welcome to the WebSlides wiki! Here we'll be adding better explanation of the features we support, documentation and we'll also try to answer frequently asked questions that we've seen on Github, Twitter, etc.
 
+Documentation for developers → [Core API](https://github.com/webslides/WebSlides/wiki/Core-API) · [Plugin Development](https://github.com/webslides/WebSlides/wiki/Plugin-development) · [Plugin Docs](https://github.com/webslides/WebSlides/wiki/Plugin-docs)
+
 ## FAQ
 
 ### Why WebSlides
