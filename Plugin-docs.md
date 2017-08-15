@@ -47,7 +47,7 @@ There's a handful of keys that can be used to achieve navigation within WebSlide
 * `+` or `Esc`: Exit slide index.
 * `f`: Toggle fullscreen mode.
 
-## Slide Index
+## Slide Index (Zoom)
 
 The slide index is accesible by either pressing the `-` (dash) key or clicking on the slides count that's on the bottom of the page. It's accessible on mobile by pinching the screen.
 
