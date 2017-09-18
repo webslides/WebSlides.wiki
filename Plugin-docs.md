@@ -40,6 +40,7 @@ There's a handful of keys that can be used to achieve navigation within WebSlide
 * `↓`: If WebSlides is vertical, it will go to the next slide.
 * `Page Up`: Go to the previous slide.
 * `Page Down`: Go to the next slide.
+* `Shift + Space`: Go to the previous slide.
 * `Space`: Go to the next slide.
 * `Home`: Go to the first slide.
 * `End`: Go to the last slide.
